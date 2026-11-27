@@ -1,0 +1,2 @@
+Benchmark Dataset,Model Architecture,Input Resolution,Total Test Images,2-Class Mean IoU (%),Crack Foreground IoU (%),Background IoU (%),Dice / F1-Score (%),Precision (%),Recall / Sensitivity (%),Pixel Accuracy (%),Inference Latency (ms),Inference FPS
+DeepCrack (Official Benchmark),MobileNetV2 U-Net (Lightweight),256x256,78,77.91,58.05,97.78,71.54,64.51,89.67,97.88,176.8,5.7

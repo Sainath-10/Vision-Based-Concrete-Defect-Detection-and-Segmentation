@@ -1,0 +1,120 @@
+{
+  "description": "Bundled real test media for the Unified Concrete Inspection System.",
+  "license_note": "CODEBRIM is restricted to non-commercial research and educational use. DeepCrack images are also restricted by the dataset authors to non-commercial research and educational use. No external media was downloaded during this build; the files below are cropped/converted copies of images already present in the protected project folders. Review the original dataset terms before redistributing this folder.",
+  "sources": [
+    {
+      "name": "CODEBRIM: COncrete DEfect BRidge IMage Dataset",
+      "url": "https://doi.org/10.5281/zenodo.2620293",
+      "license": "Custom non-commercial research/educational license",
+      "citation": "Mundt et al., Meta-Learning Convolutional Neural Architectures for Multi-Target Concrete Defect Classification, CVPR 2019"
+    },
+    {
+      "name": "DeepCrack benchmark dataset",
+      "url": "https://github.com/yhlleo/DeepCrack",
+      "license": "Non-commercial research/educational use; copyrights held by the dataset authors",
+      "citation": "Liu et al., DeepCrack: A Deep Hierarchical Feature Learning Architecture for Crack Segmentation, Neurocomputing 2019"
+    }
+  ],
+  "images": [
+    {
+      "file": "crack_01.jpg",
+      "scenario": "Clear crack",
+      "expected_class": "Crack",
+      "annotation": ["Crack"],
+      "source": "DeepCrack / DeepCrack_11113.jpg"
+    },
+    {
+      "file": "crack_02.jpg",
+      "scenario": "Hairline crack",
+      "expected_class": "Crack",
+      "annotation": ["Crack"],
+      "source": "DeepCrack / DeepCrack_11155.jpg"
+    },
+    {
+      "file": "crack_03.jpg",
+      "scenario": "Multiple cracks",
+      "expected_class": "Crack",
+      "annotation": ["Crack"],
+      "source": "DeepCrack / DeepCrack_11123.jpg"
+    },
+    {
+      "file": "spalling_01.jpg",
+      "scenario": "Spalled concrete",
+      "expected_class": "Spallation",
+      "annotation": ["Spallation", "Efflorescence"],
+      "source": "CODEBRIM test / image_0000768_crop_0000003.png"
+    },
+    {
+      "file": "efflorescence_01.jpg",
+      "scenario": "White salt efflorescence",
+      "expected_class": "Efflorescence",
+      "annotation": ["Efflorescence"],
+      "source": "CODEBRIM test / image_0000084_crop_0000001.png"
+    },
+    {
+      "file": "exposed_rebar_01.jpg",
+      "scenario": "Exposed reinforcing bar",
+      "expected_class": "ExposedBars",
+      "annotation": ["ExposedBars"],
+      "source": "CODEBRIM test / image_0001015_crop_0000001.png"
+    },
+    {
+      "file": "rust_01.jpg",
+      "scenario": "Rust / corrosion staining",
+      "expected_class": "CorrosionStain",
+      "annotation": ["CorrosionStain"],
+      "source": "CODEBRIM test / image_0000404_crop_0000001.png"
+    },
+    {
+      "file": "defect_free_01.jpg",
+      "scenario": "Normal concrete",
+      "expected_class": "Background",
+      "annotation": ["Background"],
+      "source": "CODEBRIM test / image_0000038_crop_0000001.png"
+    },
+    {
+      "file": "defect_free_02.jpg",
+      "scenario": "Normal concrete with challenging texture",
+      "expected_class": "Background",
+      "annotation": ["Background"],
+      "source": "CODEBRIM test / image_0000058_crop_0000001.png"
+    },
+    {
+      "file": "mixed_defects_01.jpg",
+      "scenario": "Mixed crack and spalling",
+      "expected_class": "Crack+Spallation",
+      "annotation": ["Crack", "Spallation"],
+      "source": "CODEBRIM test / image_0001188_crop_0000021.png"
+    }
+  ],
+  "videos": [
+    {
+      "file": "crack_inspection_01.mp4",
+      "scenario": "Crack wall pass",
+      "duration_seconds": 7.2,
+      "description": "Generated pan/zoom across three real crack images; no third-party footage.",
+      "source_images": ["crack_01.jpg", "crack_03.jpg", "crack_02.jpg"]
+    },
+    {
+      "file": "crack_closeup_01.mp4",
+      "scenario": "Crack close-up",
+      "duration_seconds": 4.8,
+      "description": "Generated close pan over two real crack images.",
+      "source_images": ["crack_02.jpg", "crack_01.jpg"]
+    },
+    {
+      "file": "defect_inspection_01.mp4",
+      "scenario": "Other defect surfaces",
+      "duration_seconds": 9.7,
+      "description": "Generated pan across spalling, efflorescence, exposed rebar and rust examples.",
+      "source_images": ["spalling_01.jpg", "efflorescence_01.jpg", "exposed_rebar_01.jpg", "rust_01.jpg"]
+    },
+    {
+      "file": "defect_free_inspection_01.mp4",
+      "scenario": "Normal surfaces",
+      "duration_seconds": 4.8,
+      "description": "Generated pan across two normal concrete examples.",
+      "source_images": ["defect_free_01.jpg", "defect_free_02.jpg"]
+    }
+  ]
+}

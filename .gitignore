@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# Only the four project folders are published.
+# ---------------------------------------------------------------------------
+/project.md
+/Report.txt
+/Project_Presentation_Template.pptx
+/Mid Evaluation/
+/End Evaluation/
+
+# One README only: the repository root one.
+**/README.md
+!/README.md
+
+# ---------------------------------------------------------------------------
+# Datasets (large local image corpora)
+# ---------------------------------------------------------------------------
+**/Datasets/
+**/CODEBRIM_classification_dataset/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# ---------------------------------------------------------------------------
+# Environments and caches
+# ---------------------------------------------------------------------------
+.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ui_review/
+.freebuff/
+
+# ---------------------------------------------------------------------------
+# Generated inspection outputs
+# ---------------------------------------------------------------------------
+Unified Concrete Inspection System/outputs/images/*
+Unified Concrete Inspection System/outputs/videos/*
+Unified Concrete Inspection System/outputs/reports/*
+!Unified Concrete Inspection System/outputs/images/.gitkeep
+!Unified Concrete Inspection System/outputs/videos/.gitkeep
+!Unified Concrete Inspection System/outputs/reports/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Large media and OS metadata
+# ---------------------------------------------------------------------------
+*.mp4
+*.mov
+*.avi
+__MACOSX/
+.DS_Store
+Thumbs.db

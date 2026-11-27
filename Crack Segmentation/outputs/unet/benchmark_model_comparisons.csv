@@ -1,0 +1,5 @@
+Model / Paper,Architecture Type,Venue & Year,Evaluation Dataset,Mean IoU (%),F1-Score / Dice (%),Precision (%),Recall (%),Key Architectural Focus
+CrackFormer (Liu et al.),Transformer (Scaling & Self-Attention),ICCV 2021,DeepCrack,78.1,87.7,88.5,86.9,Long-range global context & fine crack continuity
+Modified U-Net (Lau et al.),ResNet-Backbone Modified U-Net,IEEE Access 2020,DeepCrack,70.02,82.34,84.1,80.65,Pavement surface texture feature extraction
+Attention U-Net (Oktay et al.),Attention-Gated U-Net,MIDL 2018,DeepCrack,75.64,86.13,87.2,85.1,Attention gates for salient crack focus
+Ours (MobileNetV2 U-Net),MobileNetV2 + 5 Transpose-Conv Decoder,This Work (2026),DeepCrack,77.91,71.54,64.51,89.67,Real-time mobile inference & high crack recall

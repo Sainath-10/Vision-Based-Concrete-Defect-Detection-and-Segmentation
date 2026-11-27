@@ -1,0 +1,2 @@
+Total Test Images,Accuracy (%),Precision (%),Recall / Sensitivity (%),Specificity (%),F1-Score / Dice (%),ROC-AUC (%),True Positives (TP),True Negatives (TN),False Positives (FP),False Negatives (FN)
+8000,99.9,99.85,99.95,99.85,99.9,100.0,3998,3994,6,2
